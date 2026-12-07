@@ -1,0 +1,17 @@
+=== DEMOSTRACIÓN OBJECT POOL - TENDAK 2WD ===
+[Reserva] Se creó la unidad de procesamiento #1.
+[Reserva] Se creó la unidad de procesamiento #2.
+[Agotamiento] No hay unidades disponibles. Capacidad máxima: 2.
+[Cliente] La tercera solicitud fue rechazada de forma controlada.
+[Unidad #1] Procesando lectura de sensor: 125
+[Unidad #2] Procesando lectura de sensor: 180
+[Reserva] Se devolvió la unidad #1.
+[Reserva] Se reutilizó la unidad #1.
+[Comprobación] ¿Se reutilizó la unidad #1? true
+[Unidad #1] Procesando lectura de sensor: 240
+[Estado] Unidades creadas: 2
+[Estado] Unidades ocupadas: 2
+[Estado] Unidades disponibles: 0
+[Reserva] Se devolvió la unidad #1.
+[Reserva] Se devolvió la unidad #2.
+=== FIN DE LA DEMOSTRACIÓN ===

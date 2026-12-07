@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6" fill="none" stroke="#26354a" stroke-width="1.5"/></marker><style>.t{font:18px Arial;fill:#172337}.s{font:15px Arial;fill:#172337}.a{fill:#e1efff;stroke:#26354a;stroke-width:2;rx:8}.life{stroke:#7b8796;stroke-width:2;stroke-dasharray:7 6}.m{stroke:#26354a;stroke-width:2;fill:none;marker-end:url(#ar)}</style></defs>
+<rect width="1200" height="760" fill="#f7f9fc"/><text x="600" y="42" text-anchor="middle" class="t" font-size="26" font-weight="bold">Diagrama de secuencia - Object Pool</text>
+<rect class="a" x="70" y="85" width="210" height="55"/><text class="t" x="175" y="119" text-anchor="middle">Cliente / Principal</text><rect class="a" x="480" y="85" width="240" height="55"/><text class="t" x="600" y="119" text-anchor="middle">ReservaProcesamiento</text><rect class="a" x="900" y="85" width="230" height="55"/><text class="t" x="1015" y="119" text-anchor="middle">UnidadProcesamiento</text>
+<path class="life" d="M175 140 V710 M600 140 V710 M1015 140 V710"/>
+<path class="m" d="M175 185 H600"/><text class="s" x="385" y="175" text-anchor="middle">adquirir() → crea unidad #1</text>
+<path class="m" d="M600 225 H1015"/><text class="s" x="805" y="215" text-anchor="middle">new UnidadProcesamiento(#1)</text>
+<path class="m" d="M175 275 H600"/><text class="s" x="385" y="265" text-anchor="middle">adquirir() → crea unidad #2</text>
+<path class="m" d="M175 325 H600"/><text class="s" x="385" y="315" text-anchor="middle">adquirir() → Optional.empty()</text>
+<text class="s" x="620" y="355">Pool agotado: no bloquea</text>
+<path class="m" d="M175 395 H1015"/><text class="s" x="595" y="385" text-anchor="middle">procesarLectura()</text>
+<path class="m" d="M175 455 H600"/><text class="s" x="385" y="445" text-anchor="middle">devolver(unidad #1)</text>
+<path class="m" d="M175 515 H600"/><text class="s" x="385" y="505" text-anchor="middle">adquirir() → reutiliza #1</text>
+<path class="m" d="M600 565 H175"/><text class="s" x="385" y="555" text-anchor="middle">entrega la misma referencia</text>
+<path class="m" d="M175 625 H1015"/><text class="s" x="595" y="615" text-anchor="middle">procesarLectura() con unidad reutilizada</text>
+<text class="s" x="600" y="700" text-anchor="middle">La reserva no vuelve a crear el recurso: lo retira de disponibles y lo marca ocupado.</text>
+</svg>
